@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sugerir local - Rota da Inclusão</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="pagina">
+
+            <div class="faixa-superior">
+                <span>Rota da Inclusão</span>
+            </div>
+
+            <header class="cabecalho">
+
+                <div class="logo">
+
+                    <a href="index.html" aria-label="Rota da Inclusão - Página inicial">
+
+                        <img src="image/logo.jpeg"
+                            alt="Logo do Rota da Inclusão"
+                            class="logo-imagem">
+
+                    </a>
+
+                </div>
+
+                <nav class="menu" aria-label="Menu principal">
+
+                    <a href="index.html">Início</a>
+
+                    <a href="novoLocal.html" class="link-ativo" aria-current="page">
+                        Sugerir local
+                    </a>
+
+                    <a href="quemSomos.html">Quem somos</a>
+
+                </nav>
+
+            </header>
+
+
+            <main class="conteudo">
+
+                <!-- O título será alterado pelo cadastro.js na edição. -->
+                <h1 id="tituloFormulario">Cadastrar local acessível</h1>
+
+                <p class="descricao">
+                    Compartilhe informações que ajudem outras pessoas
+                    a encontrar estabelecimentos acessíveis.
+                </p>
+
+
+                <form id="formLocal" class="form-local">
+
+                    <!-- Nome do estabelecimento -->
+                    <label for="nome">Nome do estabelecimento *</label>
+
+                    <input
+                        id="nome"
+                        name="nome"
+                        maxlength="100"
+                        required
+                    >
+
+
+                    <!-- Categoria -->
+                    <label for="categoria">Categoria principal *</label>
+
+                    <select id="categoria" name="categoria" required>
+
+                        <option value="">Selecione uma categoria</option>
+
+                        <option value="rampa">Restaurante</option>
+
+                        <option value="banheiro">Prédio Público</option>
+
+                        <option value="transporte">Lazer</option>
+
+                        <option value="outro">Outro estabelecimento</option>
+
+                    </select>
+
+
+                    <!-- Endereço -->
+                    <label for="endereco">Endereço completo *</label>
+
+                    <input
+                        id="endereco"
+                        name="endereco"
+                        placeholder="Rua, número, cidade e estado"
+                        maxlength="250"
+                        required
+                    >
+
+
+                    <!-- Foto -->
+                    <label for="foto">Foto do estabelecimento *</label>
+
+                    <input
+                        id="foto"
+                        name="foto"
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp"
+                    >
+
+                    <small>
+                        Use uma imagem JPG, PNG ou WebP de até 8 MB.
+                        Na edição, você pode manter a foto atual.
+                    </small>
+
+                    <img
+                        id="previewFoto"
+                        class="preview-foto"
+                        alt="Prévia da foto selecionada"
+                        hidden
+                    >
+
+
+                    <!-- Recursos de acessibilidade -->
+                    <h2 class="titulo-form">Detalhes de acessibilidade</h2>
+
+                    <p class="ajuda">
+                        Marque os recursos presentes no local.
+                    </p>
+
+                    <div class="opcoes-acessibilidade">
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Rampa de acesso">
+                            Rampa de acesso
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Entrada sem degraus">
+                            Entrada sem degraus
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Banheiro adaptado">
+                            Banheiro adaptado
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Vagas reservadas">
+                            Vagas reservadas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Piso tátil">
+                            Piso tátil
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Sinalização em Braille">
+                            Sinalização em Braille
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Atendimento acessível">
+                            Atendimento acessível
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="recursos" value="Espaço para cadeira de rodas">
+                            Espaço para cadeira de rodas
+                        </label>
+
+                    </div>
+
+
+                    <!-- Outros detalhes -->
+                    <label for="descricao">Outros detalhes</label>
+
+                    <textarea
+                        id="descricao"
+                        name="descricao"
+                        rows="4"
+                        maxlength="1000"
+                        placeholder="Descreva rampas, elevadores, portas, circulação etc."
+                    ></textarea>
+
+
+                    <!-- Avaliação -->
+                    <label for="avaliacao">Sua avaliação *</label>
+
+                    <select id="avaliacao" name="avaliacao" required>
+
+                        <option value="">Selecione as estrelas</option>
+
+                        <option value="5">★★★★★ — 5 estrelas</option>
+
+                        <option value="4">★★★★☆ — 4 estrelas</option>
+
+                        <option value="3">★★★☆☆ — 3 estrelas</option>
+
+                        <option value="2">★★☆☆☆ — 2 estrelas</option>
+
+                        <option value="1">★☆☆☆☆ — 1 estrela</option>
+
+                    </select>
+
+
+                    <!-- Concordância com os documentos -->
+                    <div class="concordancia" id="areaTermos">
+
+                        <label for="aceiteTermos" class="label-concordancia">
+
+                            <input
+                                type="checkbox"
+                                id="aceiteTermos"
+                                name="aceiteTermos"
+                                value="sim"
+                                required
+                            >
+
+                            <span>
+
+                                Li e concordo com os
+
+                                <a href="termosUso.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    Termos de Uso
+                                </a>
+
+                                e a
+
+                                <a href="politicaPrivacidade.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    Política de Privacidade
+                                </a>
+
+                                do Rota da Inclusão.
+
+                                <strong>*</strong>
+
+                            </span>
+
+                        </label>
+
+                        <small>
+                            A concordância é obrigatória para concluir o cadastro.
+                        </small>
+
+                    </div>
+
+
+                    <!-- Botão para cadastrar ou atualizar -->
+                    <button
+                        type="submit"
+                        class="botao-filtro"
+                        id="botaoSalvar"
+                    >
+
+                        <i class="fa-solid fa-floppy-disk" aria-hidden="true"></i>
+
+                        Cadastrar local
+
+                    </button>
+
+
+                    <!-- Botão de exclusão: aparece somente na edição -->
+                    <button
+                        type="button"
+                        class="botao-excluir"
+                        id="excluirLocal"
+                        hidden
+                    >
+
+                        <i class="fa-solid fa-trash" aria-hidden="true"></i>
+
+                        Excluir este local
+
+                    </button>
+
+
+                    <!-- Mensagens do formulário -->
+                    <p id="mensagem" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </main>
+
+
+            <footer class="rodape">
+
+                Rota da Inclusão - Desenvolvido pelos Acadêmicos do 2º Período
+                do curso de TADS - Ponte Alta do Tocantins
+
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <!-- Arquivo responsável pelo cadastro, edição e exclusão -->
+    <script src="cadastro.js"></script>
+
+</body>
+
+</html>

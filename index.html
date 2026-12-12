@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rota da Inclusão - Início</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="pagina">
+            <div class="faixa-superior"><span>Rota da Inclusão</span></div>
+            <header class="cabecalho">
+
+                <div class="logo">
+                    <a href="index.html" aria-label="Rota da Inclusão - Página inicial">
+                        <img src="image/logo.jpeg" alt="Logo do Rota da Inclusão" class="logo-imagem">
+                    </a>
+
+
+                </div>
+
+                <nav class="menu" aria-label="Menu principal">
+                    <a href="index.html" class="link-ativo" aria-current="page">Início</a>
+                    <a href="novoLocal.html">Sugerir local</a>
+                    <a href="quemSomos.html">Quem somos</a>
+                </nav>
+            </header>
+            <main class="conteudo">
+                <h1>Rota da Inclusão</h1>
+                <p class="descricao">Pessoas com mobilidade reduzida ou deficiência enfrentam desafios diários para
+                    encontrar estabelecimentos com condições adequadas de acessibilidade.</p>
+                <form id="formBusca" class="busca" role="search">
+                    <input type="search" id="campoBusca" placeholder="BUSCAR LOCAL ACESSÍVEL..."
+                        aria-label="Buscar local acessível">
+                    <button type="submit" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"
+                            aria-hidden="true"></i></button>
+                </form>
+                <div class="filtros" aria-label="Filtros de acessibilidade">
+                    <article class="card"><i class="fa-solid fa-wheelchair-move icone" aria-hidden="true"></i>
+                        <h2>Rampa</h2>
+                        <p>Acesso sem degraus</p><button type="button" class="botao-filtro" data-filtro="rampa"
+                            aria-pressed="false">Filtrar</button>
+                    </article>
+                    <article class="card"><i class="fa-solid fa-toilet icone" aria-hidden="true"></i>
+                        <h2>Banheiro</h2>
+                        <p>Banheiro adaptado</p><button type="button" class="botao-filtro" data-filtro="banheiro"
+                            aria-pressed="false">Filtrar</button>
+                    </article>
+                </div>
+                <section class="secao-locais" id="locais" aria-labelledby="titulo-locais">
+                    <h2 id="titulo-locais">Locais acessíveis cadastrados</h2>
+                    <p class="descricao">Confira fotos, avaliações e recursos de acessibilidade dos estabelecimentos.
+                    </p>
+                    <button type="button" id="limparFiltros" class="botao-secundario" hidden>Limpar filtros</button>
+                    <div id="listaLocais" class="lista-locais"></div>
+                    <p id="semLocais" class="mensagem-vazia" role="status" aria-live="polite" hidden>Nenhum local
+                        cadastrado ainda. Seja o primeiro a contribuir!</p>
+                    <a href="novoLocal.html" class="botao-filtro link-cadastro"><i class="fa-solid fa-plus"
+                            aria-hidden="true"></i> Cadastrar novo local</a>
+                </section>
+            </main>
+            <footer class="rodape">Rota da Inclusão - Desenvolvido pelos Acadêmicos do 2º Período do curso de TADS -
+                Ponte Alta do Tocantins</footer>
+        </div>
+
+    </div>
+</body>
+
+</html>
